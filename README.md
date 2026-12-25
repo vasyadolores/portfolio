@@ -9,3 +9,7 @@
 | [Штрих](https://github.com/vasyadolores/shtrih-portfolio) | Прототип рабочего места сборщика Wildberries и Ozon. Заказы, маркировка, предпросмотр этикеток и отгрузки. | React, TypeScript, Vite, Tailwind CSS |
 
 Во всех демонстрациях используются вымышленные данные.
+
+## Privacy Guard
+
+[Кейс Privacy Guard](https://github.com/vasyadolores/privacy-guard-portfolio) — исследовательский проект защищённого подключения для Windows. Внутри — новый дизайн, проверенные направления исследований и дорожная карта.
